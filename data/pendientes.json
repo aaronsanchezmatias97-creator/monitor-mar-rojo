@@ -1,7 +1,42 @@
 {
   "aviso": "Recogido automáticamente. Pendiente de verificación por el analista.",
-  "actualizado": "2026-11-28T14:17:29Z",
+  "actualizado": "2026-11-29T14:21:18Z",
   "pendientes": [
+    {
+      "id": "2e61b2113028",
+      "fecha": "2026-11-29",
+      "fuente": "Al Jazeera English",
+      "titulo": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
+      "enlace": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss"
+    },
+    {
+      "id": "fbcb12a6c810",
+      "fecha": "2026-11-29",
+      "fuente": "Al Jazeera English",
+      "titulo": "As Houthis advance on Aden, another aid lifeline for Yemen is at risk",
+      "enlace": "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss"
+    },
+    {
+      "id": "7da30ccdda05",
+      "fecha": "2026-11-29",
+      "fuente": "Al Jazeera English",
+      "titulo": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+      "enlace": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss"
+    },
+    {
+      "id": "bec6f8e9c293",
+      "fecha": "2026-11-29",
+      "fuente": "Al Jazeera English",
+      "titulo": "Saudi-led coalition strikes Houthi targets in Yemen",
+      "enlace": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss"
+    },
+    {
+      "id": "4daaa89c2f05",
+      "fecha": "2026-11-29",
+      "fuente": "BBC Arabic",
+      "titulo": "التحالف: الحرب في اليمن قد تنتهي غداً إذا وافقت جماعة الحوثي على خطة السلام الأممية",
+      "enlace": "https://www.bbc.com/arabic/articles/cvze7wxd652lo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "3eb764b8cd39",
       "fecha": "2026-11-28",
