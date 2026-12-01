@@ -1,7 +1,14 @@
 {
   "aviso": "Recogido automáticamente. Pendiente de verificación por el analista.",
-  "actualizado": "2026-11-30T17:02:12Z",
+  "actualizado": "2026-12-01T23:57:51Z",
   "pendientes": [
+    {
+      "id": "c947db00bc1e",
+      "fecha": "2026-12-01",
+      "fuente": "Al Jazeera English",
+      "titulo": "Yemeni government forces attack Houthi-held territory as battles spread",
+      "enlace": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss"
+    },
     {
       "id": "0c55166de525",
       "fecha": "2026-11-30",
