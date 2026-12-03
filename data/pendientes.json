@@ -1,7 +1,28 @@
 {
   "aviso": "Recogido automáticamente. Pendiente de verificación por el analista.",
-  "actualizado": "2026-12-01T23:57:51Z",
+  "actualizado": "2026-12-03T05:10:27Z",
   "pendientes": [
+    {
+      "id": "7b00d454ea01",
+      "fecha": "2026-12-03",
+      "fuente": "Al Jazeera English",
+      "titulo": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+      "enlace": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower?traffic_source=rss"
+    },
+    {
+      "id": "459dd6572f84",
+      "fecha": "2026-12-03",
+      "fuente": "Al Jazeera English",
+      "titulo": "Iran war live: Houthi missile debris hits Riyadh office tower; four injured",
+      "enlace": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss"
+    },
+    {
+      "id": "e61cac9449b8",
+      "fecha": "2026-12-03",
+      "fuente": "BBC Arabic",
+      "titulo": "السعودية تعلن اعتراض صاروخ حوثي باتجاه الرياض والحوثيون يتحدثون عن غارات على صنعاء",
+      "enlace": "https://www.bbc.com/arabic/articles/cwvg2r1e39mlo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "c947db00bc1e",
       "fecha": "2026-12-01",
