@@ -1,7 +1,14 @@
 {
   "aviso": "Recogido automáticamente. Pendiente de verificación por el analista.",
-  "actualizado": "2026-12-03T05:10:27Z",
+  "actualizado": "2026-12-04T06:01:34Z",
   "pendientes": [
+    {
+      "id": "d52db6121468",
+      "fecha": "2026-12-04",
+      "fuente": "Al Jazeera English",
+      "titulo": "Iran war live: Saudi air defences intercept Houthi missile over Riyadh",
+      "enlace": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss"
+    },
     {
       "id": "7b00d454ea01",
       "fecha": "2026-12-03",
@@ -22,6 +29,13 @@
       "fuente": "BBC Arabic",
       "titulo": "السعودية تعلن اعتراض صاروخ حوثي باتجاه الرياض والحوثيون يتحدثون عن غارات على صنعاء",
       "enlace": "https://www.bbc.com/arabic/articles/cwvg2r1e39mlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "e9088e465093",
+      "fecha": "2026-12-03",
+      "fuente": "BBC Arabic",
+      "titulo": "دمشق تنعى أربعة ضباط سوريين في السعودية والحوثيون يقولون إنهم قتلوا بضربة صاروخية",
+      "enlace": "https://www.bbc.com/arabic/articles/c30rk4qp954lo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "c947db00bc1e",
