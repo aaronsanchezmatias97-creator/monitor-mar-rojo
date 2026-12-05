@@ -1,7 +1,21 @@
 {
   "aviso": "Recogido automáticamente. Pendiente de verificación por el analista.",
-  "actualizado": "2026-12-04T06:01:34Z",
+  "actualizado": "2026-12-05T14:27:28Z",
   "pendientes": [
+    {
+      "id": "6e2031cbf683",
+      "fecha": "2026-12-05",
+      "fuente": "Al Jazeera English",
+      "titulo": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
+      "enlace": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss"
+    },
+    {
+      "id": "9db9e3b66531",
+      "fecha": "2026-12-05",
+      "fuente": "BBC Arabic",
+      "titulo": "التحالف يطلق عملية \"رد عسكري حازم\" ضد الحوثيين بعد الهجوم على ميناء فرسان السعودي",
+      "enlace": "https://www.bbc.com/arabic/articles/c6zxv7en29r8o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "d52db6121468",
       "fecha": "2026-12-04",
