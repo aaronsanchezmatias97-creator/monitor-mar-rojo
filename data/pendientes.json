@@ -1,7 +1,21 @@
 {
   "aviso": "Recogido automáticamente. Pendiente de verificación por el analista.",
-  "actualizado": "2026-12-06T14:29:22Z",
+  "actualizado": "2026-12-07T17:09:59Z",
   "pendientes": [
+    {
+      "id": "19f987283773",
+      "fecha": "2026-12-07",
+      "fuente": "BBC Arabic",
+      "titulo": "تسعة قتلى في غارات سعودية على اليمن غداة استهداف الحوثيين برج الفيصلية في الرياض",
+      "enlace": "https://www.bbc.com/arabic/articles/c6rmg148pdr7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "85f8231958a2",
+      "fecha": "2026-12-06",
+      "fuente": "gCaptain",
+      "titulo": "As Crisis Bites, Cuba`s Endangered Sea Turtles Fend For Themselves",
+      "enlace": "https://gcaptain.com/as-crisis-bites-cubas-endangered-sea-turtles-fend-for-themselves/"
+    },
     {
       "id": "6e2031cbf683",
       "fecha": "2026-12-05",
