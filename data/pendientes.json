@@ -1,7 +1,21 @@
 {
   "aviso": "Recogido automáticamente. Pendiente de verificación por el analista.",
-  "actualizado": "2026-12-08T16:50:04Z",
+  "actualizado": "2026-12-09T19:03:40Z",
   "pendientes": [
+    {
+      "id": "91675547cbaf",
+      "fecha": "2026-12-09",
+      "fuente": "Al Jazeera English",
+      "titulo": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+      "enlace": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss"
+    },
+    {
+      "id": "f9ccd10a2a78",
+      "fecha": "2026-12-09",
+      "fuente": "BBC Arabic",
+      "titulo": "الحوثيون يتبنّون استهداف برج المملكة في الرياض، وارتفاع حصيلة قتلى غارة على صنعاء إلى 12",
+      "enlace": "https://www.bbc.com/arabic/articles/cmewvpnzyw28o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "19f987283773",
       "fecha": "2026-12-07",
