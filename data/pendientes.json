@@ -1,7 +1,14 @@
 {
   "aviso": "Recogido automáticamente. Pendiente de verificación por el analista.",
-  "actualizado": "2026-12-10T20:58:08Z",
+  "actualizado": "2026-12-11T22:04:00Z",
   "pendientes": [
+    {
+      "id": "caa261348c5c",
+      "fecha": "2026-12-11",
+      "fuente": "BBC Arabic",
+      "titulo": "ولي العهد السعودي يتغيّب عن قمة مجموعة العشرين، والحوثيون يدعون إلى إخلاء ميناء جدة ومباني في الرياض",
+      "enlace": "https://www.bbc.com/arabic/articles/cqwy4em90mp3o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "91675547cbaf",
       "fecha": "2026-12-09",
