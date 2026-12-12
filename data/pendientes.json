@@ -1,7 +1,14 @@
 {
   "aviso": "Recogido automáticamente. Pendiente de verificación por el analista.",
-  "actualizado": "2026-12-11T22:04:00Z",
+  "actualizado": "2026-12-12T20:50:00Z",
   "pendientes": [
+    {
+      "id": "05f643949492",
+      "fecha": "2026-12-12",
+      "fuente": "Al Jazeera English",
+      "titulo": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
+      "enlace": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss"
+    },
     {
       "id": "caa261348c5c",
       "fecha": "2026-12-11",
@@ -22,6 +29,13 @@
       "fuente": "BBC Arabic",
       "titulo": "الحوثيون يتبنّون استهداف برج المملكة في الرياض، وارتفاع حصيلة قتلى غارة على صنعاء إلى 12",
       "enlace": "https://www.bbc.com/arabic/articles/cmewvpnzyw28o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "2591a55215ee",
+      "fecha": "2026-12-09",
+      "fuente": "BBC Arabic",
+      "titulo": "ماذا يعني انتقال هجمات الحوثيين إلى الأبراج التجارية في الرياض؟",
+      "enlace": "https://www.bbc.com/arabic/articles/c6m2lp7mn4kro?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "19f987283773",
