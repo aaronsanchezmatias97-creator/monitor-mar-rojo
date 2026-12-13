@@ -1,7 +1,21 @@
 {
   "aviso": "Recogido automáticamente. Pendiente de verificación por el analista.",
-  "actualizado": "2026-12-12T20:50:00Z",
+  "actualizado": "2026-12-13T20:00:04Z",
   "pendientes": [
+    {
+      "id": "600f65b1da64",
+      "fecha": "2026-12-13",
+      "fuente": "Al Jazeera English",
+      "titulo": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
+      "enlace": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss"
+    },
+    {
+      "id": "1c077e0c2352",
+      "fecha": "2026-12-13",
+      "fuente": "BBC Arabic",
+      "titulo": "التصعيد السعودي الحوثي: هجمات تطال الرياض وجدة وسقوط قتلى في اليمن",
+      "enlace": "https://www.bbc.com/arabic/articles/cqzjrlr3py7yo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "05f643949492",
       "fecha": "2026-12-12",
