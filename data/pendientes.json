@@ -1,7 +1,28 @@
 {
   "aviso": "Recogido automáticamente. Pendiente de verificación por el analista.",
-  "actualizado": "2026-12-13T20:00:04Z",
+  "actualizado": "2026-12-14T22:51:13Z",
   "pendientes": [
+    {
+      "id": "c36b802f56e1",
+      "fecha": "2026-12-14",
+      "fuente": "Al Jazeera English",
+      "titulo": "How do the Houthis keep attacking Saudi Arabia?",
+      "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss"
+    },
+    {
+      "id": "778951c0bfc3",
+      "fecha": "2026-12-14",
+      "fuente": "Al Jazeera English",
+      "titulo": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
+      "enlace": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss"
+    },
+    {
+      "id": "947ef3780814",
+      "fecha": "2026-12-14",
+      "fuente": "BBC Arabic",
+      "titulo": "إحباط محاولة هجوم بمسيّرة في الرياض، واتهامات بين الحوثيين والحكومة اليمنية باستهداف مستشفيات",
+      "enlace": "https://www.bbc.com/arabic/articles/c6vg2yl09wlzo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "600f65b1da64",
       "fecha": "2026-12-13",
