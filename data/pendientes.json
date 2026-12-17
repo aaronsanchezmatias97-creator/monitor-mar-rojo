@@ -1,13 +1,34 @@
 {
   "aviso": "Recogido automáticamente. Pendiente de verificación por el analista.",
-  "actualizado": "2026-12-16T16:03:14Z",
+  "actualizado": "2026-12-17T11:44:56Z",
   "pendientes": [
+    {
+      "id": "249115aabf48",
+      "fecha": "2026-12-17",
+      "fuente": "Al Jazeera English",
+      "titulo": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
+      "enlace": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss"
+    },
+    {
+      "id": "faf49e6d6ca0",
+      "fecha": "2026-12-17",
+      "fuente": "BBC Arabic",
+      "titulo": "الحكومة اليمنية تحذّر من \"التهديد الحوثي\" للملاحة الدولية، وغرق ناقلة قبالة سواحل جيبوتي",
+      "enlace": "https://www.bbc.com/arabic/articles/c804wwp7dg62o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "78d167d89e35",
       "fecha": "2026-12-16",
       "fuente": "Al Jazeera English",
       "titulo": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
       "enlace": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss"
+    },
+    {
+      "id": "5461c8519545",
+      "fecha": "2026-12-16",
+      "fuente": "gCaptain",
+      "titulo": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported",
+      "enlace": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/"
     },
     {
       "id": "e5368b52ec77",
