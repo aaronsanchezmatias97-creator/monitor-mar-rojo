@@ -1,6 +1,6 @@
 {
   "aviso": "Recogido automáticamente. Pendiente de verificación por el analista.",
-  "actualizado": "2026-12-18T11:26:05Z",
+  "actualizado": "2026-12-19T10:50:59Z",
   "pendientes": [
     {
       "id": "6ad8c509d6ae",
@@ -8,6 +8,13 @@
       "fuente": "BBC Arabic",
       "titulo": "التحالف يعلن اعتراض مسيّرتين باتجاه الرياض وتحذير أممي من \"كارثة إنسانية\" في تعز",
       "enlace": "https://www.bbc.com/arabic/articles/crjwjjx5w7y3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "361d23ba92d1",
+      "fecha": "2026-12-18",
+      "fuente": "gCaptain",
+      "titulo": "EU Naval Forces Board Second Sanctioned Tanker in Gulf of Aden",
+      "enlace": "https://gcaptain.com/eu-naval-forces-board-second-sanctioned-tanker-in-gulf-of-aden/"
     },
     {
       "id": "249115aabf48",
