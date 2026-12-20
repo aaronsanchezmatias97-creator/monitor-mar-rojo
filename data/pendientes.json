@@ -1,7 +1,28 @@
 {
   "aviso": "Recogido automáticamente. Pendiente de verificación por el analista.",
-  "actualizado": "2026-12-19T10:50:59Z",
+  "actualizado": "2026-12-20T10:54:10Z",
   "pendientes": [
+    {
+      "id": "4c3442cd20ba",
+      "fecha": "2026-12-20",
+      "fuente": "gCaptain",
+      "titulo": "Yemen’s Houthis Threaten Saudi Ports After Ras Isa Operation",
+      "enlace": "https://gcaptain.com/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/"
+    },
+    {
+      "id": "b6ac62046952",
+      "fecha": "2026-12-20",
+      "fuente": "Al Jazeera English",
+      "titulo": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+      "enlace": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss"
+    },
+    {
+      "id": "bf46b77e9889",
+      "fecha": "2026-12-19",
+      "fuente": "BBC Arabic",
+      "titulo": "الحوثيون يعلنون استهداف ثلاث محطات كهرباء سعودية، ومقتل وإصابة عشرات الأشخاص في صنعاء",
+      "enlace": "https://www.bbc.com/arabic/articles/c639g9wpjkv4o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "6ad8c509d6ae",
       "fecha": "2026-12-18",
