@@ -1,7 +1,21 @@
 {
   "aviso": "Recogido automáticamente. Pendiente de verificación por el analista.",
-  "actualizado": "2026-12-20T10:54:10Z",
+  "actualizado": "2026-12-21T13:08:38Z",
   "pendientes": [
+    {
+      "id": "dd5969e2b027",
+      "fecha": "2026-12-21",
+      "fuente": "Al Jazeera English",
+      "titulo": "Ship ablaze at Yemeni port after reported Saudi-led strike",
+      "enlace": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss"
+    },
+    {
+      "id": "5c9cb41772db",
+      "fecha": "2026-12-21",
+      "fuente": "BBC Arabic",
+      "titulo": "التحالف يتوعد بـ\"الرد الحازم\" عقب استهداف محطة غاز في جدة",
+      "enlace": "https://www.bbc.com/arabic/articles/c30rrwgk4yweo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "4c3442cd20ba",
       "fecha": "2026-12-20",
