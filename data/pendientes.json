@@ -1,7 +1,14 @@
 {
   "aviso": "Recogido automáticamente. Pendiente de verificación por el analista.",
-  "actualizado": "2026-12-23T12:25:29Z",
+  "actualizado": "2026-12-24T12:34:15Z",
   "pendientes": [
+    {
+      "id": "e3459d6daf8b",
+      "fecha": "2026-12-24",
+      "fuente": "BBC Arabic",
+      "titulo": "التحالف بقيادة السعودية يعترض صاروخاً أطلقه الحوثيون باتجاه المنطقة الشرقية، والبحرين تعلن زوال خطر لم تحدده",
+      "enlace": "https://www.bbc.com/arabic/articles/cm877xjnpgj1o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "d0f46f626da3",
       "fecha": "2026-12-22",
