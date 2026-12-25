@@ -1,13 +1,27 @@
 {
   "aviso": "Recogido automáticamente. Pendiente de verificación por el analista.",
-  "actualizado": "2026-12-24T12:34:15Z",
+  "actualizado": "2026-12-25T12:20:32Z",
   "pendientes": [
+    {
+      "id": "22a515c68021",
+      "fecha": "2026-12-25",
+      "fuente": "BBC Arabic",
+      "titulo": "تحليل: ما الذي تكشفه خطابات عبد الملك الحوثي عن تحول لغته تجاه السعودية؟",
+      "enlace": "https://www.bbc.com/arabic/articles/ck1llgz9zg7no?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "e3459d6daf8b",
       "fecha": "2026-12-24",
       "fuente": "BBC Arabic",
       "titulo": "التحالف بقيادة السعودية يعترض صاروخاً أطلقه الحوثيون باتجاه المنطقة الشرقية، والبحرين تعلن زوال خطر لم تحدده",
       "enlace": "https://www.bbc.com/arabic/articles/cm877xjnpgj1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "be761b05e6fd",
+      "fecha": "2026-12-24",
+      "fuente": "gCaptain",
+      "titulo": "Two Tankers Attacked Off Oman, UKMTO Says",
+      "enlace": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
     },
     {
       "id": "d0f46f626da3",
