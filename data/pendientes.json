@@ -1,7 +1,14 @@
 {
   "aviso": "Recogido automáticamente. Pendiente de verificación por el analista.",
-  "actualizado": "2026-12-26T11:45:21Z",
+  "actualizado": "2026-12-27T11:52:22Z",
   "pendientes": [
+    {
+      "id": "4fe1915883a5",
+      "fecha": "2026-12-27",
+      "fuente": "Al Jazeera English",
+      "titulo": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+      "enlace": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss"
+    },
     {
       "id": "22a515c68021",
       "fecha": "2026-12-25",
