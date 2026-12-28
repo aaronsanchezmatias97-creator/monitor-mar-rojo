@@ -1,6 +1,6 @@
 {
   "aviso": "Recogido automáticamente. Pendiente de verificación por el analista.",
-  "actualizado": "2026-12-27T11:52:22Z",
+  "actualizado": "2026-12-28T14:28:49Z",
   "pendientes": [
     {
       "id": "4fe1915883a5",
@@ -8,6 +8,13 @@
       "fuente": "Al Jazeera English",
       "titulo": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
       "enlace": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss"
+    },
+    {
+      "id": "f1fb0d58131f",
+      "fecha": "2026-12-27",
+      "fuente": "gCaptain",
+      "titulo": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
+      "enlace": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/"
     },
     {
       "id": "22a515c68021",
