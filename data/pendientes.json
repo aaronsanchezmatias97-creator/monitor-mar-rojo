@@ -1,7 +1,21 @@
 {
   "aviso": "Recogido automáticamente. Pendiente de verificación por el analista.",
-  "actualizado": "2026-12-28T14:28:49Z",
+  "actualizado": "2026-12-29T13:39:13Z",
   "pendientes": [
+    {
+      "id": "a34c4bc4a11e",
+      "fecha": "2026-12-29",
+      "fuente": "BBC Arabic",
+      "titulo": "معارك عنيفة في تعز، و\"أنصار الله\" يقولون إن \"غارة سعودية\" على المخا أوقعت 28 قتيلاً",
+      "enlace": "https://www.bbc.com/arabic/articles/c51kkj829p1ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "83732bac73a8",
+      "fecha": "2026-12-29",
+      "fuente": "BBC Arabic",
+      "titulo": "اليمنيون في السعودية: غضب من هجمات الحوثيين وخوف على مصير الوطن الأم",
+      "enlace": "https://www.bbc.com/arabic/articles/c63ee3x3ypdqo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "4fe1915883a5",
       "fecha": "2026-12-27",
