@@ -1,7 +1,14 @@
 {
   "aviso": "Recogido automáticamente. Pendiente de verificación por el analista.",
-  "actualizado": "2026-12-30T12:55:10Z",
+  "actualizado": "2026-12-31T13:13:45Z",
   "pendientes": [
+    {
+      "id": "d675f393b791",
+      "fecha": "2026-12-31",
+      "fuente": "BBC Arabic",
+      "titulo": "اتصال بين طهران والحوثيين في اليمن، وتدمير صاروخ باليستي أُطلق باتجاه الرياض",
+      "enlace": "https://www.bbc.com/arabic/articles/c8zxx1yq2lv9o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "a34c4bc4a11e",
       "fecha": "2026-12-29",
